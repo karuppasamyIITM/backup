@@ -1,0 +1,9 @@
+2026-01-01 15:29:50,319 - INFO - Exported DS input data to Output/DS_input_data_F1-2026.csv
+2026-01-01 15:30:29,938 - INFO - Exported DS processed data to Output/DS_project_receipt_F1-2026.csv
+2026-01-01 15:30:32,422 - INFO - Exported summary table for DS to Output/DS_summary_F1-2026.csv
+2026-01-01 15:30:32,423 - INFO - Executing modules for DS
+2026-01-01 15:30:34,994 - INFO - Exported combined data to C:\ksams\API\Automation\Foundation_process\ALL_programs_project_receipt_F1-2026.csv
+2026-01-01 15:37:36,892 - INFO - Executing modules for DS
+2026-01-01 15:37:36,892 - INFO - Exported combined data to C:\ksams\API\Automation\Foundation_process\ALL_programs_project_receipt_F1-2026.csv
+2026-01-02 18:37:46,916 - INFO - Executing modules for DS
+2026-01-02 18:37:46,928 - INFO - Exported combined data to C:\ksams\API\Automation\Foundation_process\ALL_programs_project_receipt_F1-2026.csv
